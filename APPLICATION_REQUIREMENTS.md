@@ -49,12 +49,12 @@ Use this file as the project watchlist. It tracks what is required to complete t
 
 | Requirement | Target File/Folder | Status |
 | --- | --- | --- |
-| Student input form | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
-| Placement result UI | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
-| Salary result UI | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
-| API base URL config | `frontend/decision_tree_frontend/.env.example` | Pending |
+| Student input form | `frontend/decision_tree_frontend/app/page.tsx` | Done |
+| Placement result UI | `frontend/decision_tree_frontend/app/page.tsx` | Done |
+| Salary result UI | `frontend/decision_tree_frontend/app/page.tsx` | Done |
+| API base URL config | `frontend/decision_tree_frontend/.env.example` | Done |
 | Model comparison view | `frontend/decision_tree_frontend/app/` | Pending |
-| Decision tree visualization view | `decision-tree-visualizer/` or `frontend/decision_tree_frontend/app/` | Pending |
+| Decision tree visualization view | `decision-tree-visualizer/` or `frontend/decision_tree_frontend/app/` | Starter |
 | Frontend Dockerfile | `frontend/decision_tree_frontend/Dockerfile` | Done |
 
 ## Required DevOps Work

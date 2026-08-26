@@ -28,6 +28,7 @@ python scripts/update_project_structure.py --check
 |   |-- tests/
 |   |   `-- test_api.py
 |   |-- Dockerfile
+|   |-- pytest.ini
 |   `-- requirements.txt
 |-- decision-tree-visualizer/
 |   `-- README.md
@@ -45,6 +46,7 @@ python scripts/update_project_structure.py --check
 |       |   |-- vercel.svg
 |       |   `-- window.svg
 |       |-- .dockerignore
+|       |-- .env.example
 |       |-- .gitignore
 |       |-- AGENTS.md
 |       |-- CLAUDE.md
