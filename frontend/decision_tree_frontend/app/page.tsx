@@ -206,7 +206,7 @@ export default function Home() {
         <header className="flex flex-col gap-4 border-b border-zinc-200 pb-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-sm font-medium text-emerald-700">
-              Student Placement Intelligence
+              Student Placement In    telligence
             </p>
             <h1 className="mt-2 text-3xl font-semibold text-zinc-950 sm:text-4xl">
               Candidate scorecard
