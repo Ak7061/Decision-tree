@@ -48,6 +48,7 @@ python scripts/update_project_structure.py --check
 |       |-- .dockerignore
 |       |-- .env.example
 |       |-- .gitignore
+|       |-- 1122].png
 |       |-- AGENTS.md
 |       |-- CLAUDE.md
 |       |-- Dockerfile
