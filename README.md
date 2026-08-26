@@ -1,6 +1,6 @@
 # Student Placement Intelligence Platform
 
-End-to-end machine learning application for student placement and salary prediction. The project is organized for a React frontend, FastAPI backend, ML training code, Docker containers, and GitHub Actions CI/CD.
+End-to-end machine learning application for student placement and salary prediction. The project is organized for a Next.js frontend, FastAPI backend, ML training code, Docker containers, and GitHub Actions CI/CD.
 
 ## Current Status
 
@@ -8,7 +8,7 @@ This repository now contains the starter structure needed to build the applicati
 
 ## Main Folders
 
-- `frontend/` - React user interface.
+- `frontend/decision_tree_frontend/` - Next.js user interface.
 - `backend/` - FastAPI REST API.
 - `ml/` - data science notebooks, preprocessing, training, evaluation, and model artifacts.
 - `decision-tree-visualizer/` - reserved module for the decision tree visualization feature.
@@ -63,7 +63,7 @@ http://localhost:8000/docs
 ## Local Frontend Setup
 
 ```powershell
-cd D:\Aiml_project\frontend
+cd D:\Aiml_project\frontend\decision_tree_frontend
 npm install
 npm run dev
 ```
@@ -71,7 +71,7 @@ npm run dev
 Frontend URL:
 
 ```text
-http://localhost:5173
+http://localhost:3000
 ```
 
 ## ML Setup

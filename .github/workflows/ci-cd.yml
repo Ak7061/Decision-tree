@@ -57,7 +57,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: frontend
+        working-directory: frontend/decision_tree_frontend
 
     steps:
       - uses: actions/checkout@v6
@@ -67,7 +67,7 @@ jobs:
           node-version: "24"
 
       - name: Install frontend dependencies
-        run: npm install
+        run: npm ci
 
       - name: Lint frontend
         run: npm run lint --if-present
@@ -90,4 +90,4 @@ jobs:
         run: docker build -t student-placement-backend:ci ./backend
 
       - name: Build frontend image
-        run: docker build -t student-placement-frontend:ci ./frontend
+        run: docker build -t student-placement-frontend:ci ./frontend/decision_tree_frontend

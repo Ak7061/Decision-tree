@@ -11,12 +11,16 @@ END_MARKER = "<!-- PROJECT_STRUCTURE:END -->"
 IGNORE_NAMES = {
     ".git",
     ".mypy_cache",
+    ".next",
     ".pytest_cache",
     ".ruff_cache",
     ".venv",
+    ".vscode",
     "__pycache__",
     "build",
     "dist",
+    "logs",
+    "next-env.d.ts",
     "node_modules",
     "venv",
 }

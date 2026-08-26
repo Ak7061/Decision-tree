@@ -1,6 +1,7 @@
 venv/
 .venv/
 backend/venv/
+.vscode/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -13,7 +14,12 @@ backend/logs/
 node_modules/
 dist/
 build/
+.next/
+out/
 .vite/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
 
 .env
 .env.*

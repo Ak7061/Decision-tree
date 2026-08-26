@@ -10,7 +10,7 @@ Use this file as the project watchlist. It tracks what is required to complete t
 | Salary prediction | Predict expected salary/package for placed students | Scaffolded |
 | Model comparison | Compare KNN, Logistic Regression, Decision Tree, and Linear Regression metrics | Pending |
 | Decision tree visualizer | Show tree depth, split logic, feature importance, and prediction path | Pending |
-| React UI | Form-based student input and prediction output | Scaffolded |
+| Next.js UI | Form-based student input and prediction output | Scaffolded |
 | FastAPI backend | REST API for health, placement prediction, and salary prediction | Scaffolded |
 | Docker | Containerize backend and frontend | Scaffolded |
 | CI/CD | Run docs check, backend tests, frontend build, and Docker build | Scaffolded |
@@ -49,13 +49,13 @@ Use this file as the project watchlist. It tracks what is required to complete t
 
 | Requirement | Target File/Folder | Status |
 | --- | --- | --- |
-| Student input form | `frontend/src/App.jsx` | Scaffolded |
-| Placement result UI | `frontend/src/App.jsx` | Scaffolded |
-| Salary result UI | `frontend/src/App.jsx` | Scaffolded |
-| API base URL config | `frontend/.env.example` | Done |
-| Model comparison view | `frontend/src/` | Pending |
-| Decision tree visualization view | `decision-tree-visualizer/` or `frontend/src/` | Pending |
-| Frontend Dockerfile | `frontend/Dockerfile` | Done |
+| Student input form | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
+| Placement result UI | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
+| Salary result UI | `frontend/decision_tree_frontend/app/page.tsx` | Pending |
+| API base URL config | `frontend/decision_tree_frontend/.env.example` | Pending |
+| Model comparison view | `frontend/decision_tree_frontend/app/` | Pending |
+| Decision tree visualization view | `decision-tree-visualizer/` or `frontend/decision_tree_frontend/app/` | Pending |
+| Frontend Dockerfile | `frontend/decision_tree_frontend/Dockerfile` | Done |
 
 ## Required DevOps Work
 
