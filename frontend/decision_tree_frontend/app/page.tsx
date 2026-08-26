@@ -209,7 +209,7 @@ export default function Home() {
               Student Placement In    telligence
             </p>
             <h1 className="mt-2 text-3xl font-semibold text-zinc-950 sm:text-4xl">
-              Candidate scorecard
+              Candidate sco9844recard
             </h1>
           </div>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
